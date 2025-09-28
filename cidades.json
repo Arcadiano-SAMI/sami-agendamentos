@@ -1,0 +1,126 @@
+{
+  "1": {
+    "nome": "Guarapari",
+    "regioes": [
+      {
+        "nome": "Aeroporto",
+        "data": "03/10",
+        "periodo": "Manhã",
+        "endereco": "Av. Padre José de Anchieta, nº 1541, Aeroporto - Guarapari/ES",
+        "referencia": "Ao lado da Moura calçados / em frente a Padaria e lanchonete Aeroporto / na rua do bar do Zani. O exame será realizado na clínica Optoclinic",
+        "localizacao": "https://maps.app.goo.gl/dSkoszZYatYF1CRP9",
+        "horarios": ["08:30", "09:00", "09:30", "10:00", "10:30", "11:00"]
+      },
+      {
+        "nome": "Centro",
+        "data": "30/09",
+        "periodo": "Manhã",
+        "endereco": "Av. Dr. Roberto Calmon, nº 170 - Centro, Guarapari - ES",
+        "referencia": "Ao lado do shopping Guarapari. O exame será realizado na clínica Optoclinic",
+        "localizacao": "https://maps.app.goo.gl/WbNqbZ78AyVDBBuC8",
+        "horarios": ["08:30", "09:00", "09:30", "10:00", "10:30", "11:00"]
+      },
+      {
+        "nome": "Muquiçaba",
+        "data": "30/09",
+        "periodo": "Tarde",
+        "endereco": "R. Santana do Iapó, nº 30 - Loja 1 - Muquiçaba, Guarapari - ES",
+        "referencia": "Em frente ao hospital São Pedro. O exame será realizado na clínica Optoclinic",
+        "localizacao": "https://maps.app.goo.gl/YLh3EReXkZv73QagPA",
+        "horarios": ["13:30", "14:00", "14:30", "15:00", "15:30", "16:00"]
+      }
+    ]
+  },
+  "2": {
+    "nome": "Vila Velha",
+    "regioes": [
+      {
+        "nome": "Centro Vila Velha",
+        "data": "30/09",
+        "periodo": "Tarde",
+        "endereco": "Rua Coronel Sodré, nº 585 - Centro, Vila Velha/ES",
+        "referencia": "Ao lado da Hígia Pharma / Ed. ANTENOR BRAGA, 2° andar, sala 203. O exame será feito pela Optoclinic",
+        "localizacao": "https://maps.app.goo.gl/fFTpjUx2TJfvPwNk8",
+        "horarios": ["13:30", "14:00", "14:30", "15:00", "15:30", "16:00"]
+      },
+      {
+        "nome": "Itapuã",
+        "data": "30/09",
+        "periodo": "Manhã",
+        "endereco": "Av. Professora Francelina Carneiro Setubal, nº 2001, Itapoã, Vila Velha/ES",
+        "referencia": "Ao lado do associação beneficente DR. Hércules / em frente a loja Moura elétrica / na rua do associação beneficente DR. Hércules. O exame será realizado na clínica COPI",
+        "localizacao": "https://maps.app.goo.gl/R57acTTSqD7tDcbg6",
+        "horarios": ["08:30", "09:00", "09:30", "10:00", "10:30", "11:00"]
+      },
+      {
+        "nome": "Lindenberg",
+        "data": "30/09",
+        "periodo": "Tarde",
+        "endereco": "Av. Carlos Lindenberg, nº 2339, Nossa Senhora da Penha, Vila Velha/ES",
+        "referencia": "Ao lado da lotérica / em frente a Contauto Center / na rua do Hospital evangélico antes da entrada do Ibes. O exame será realizado na clínica Optoclinic",
+        "localizacao": "https://maps.app.goo.gl/TnozN54xZSP8b2qz8",
+        "horarios": ["13:30", "14:00", "14:30", "15:00", "15:30", "16:00"]
+      },
+      {
+        "nome": "Terra Vermelha",
+        "data": "01/10",
+        "periodo": "Tarde",
+        "endereco": "Av. Afonso Claudio, nº 01, Loja 02, Terra Vermelha - Vila Velha/ES",
+        "referencia": "Ao lado da Loja Yasmin / em frente a Lanchonete Rodrigues / na rua da Caixa Econômica Federal. O exame será realizado na clínica Optoclinic",
+        "localizacao": "https://maps.app.goo.gl/j7o9YnaLJ3FcJfBr9",
+        "horarios": ["13:30", "14:00", "14:30", "15:00", "15:30", "16:00"]
+      }
+    ]
+  },
+  "3": {
+    "nome": "Viana",
+    "regioes": [
+      {
+        "nome": "Marcílio",
+        "data": "01/10",
+        "periodo": "Manhã",
+        "endereco": "Av Vitória, Loja 02, Q 34, nº 13, Marcílio de Noronha - Viana/ES",
+        "referencia": "Ao lado do central de compras. O exame será realizado na clínica Optoclinic",
+        "localizacao": "https://maps.app.goo.gl/7Zh3DurJmWH2z1w37",
+        "horarios": ["08:30", "09:00", "09:30", "10:00", "10:30", "11:00"]
+      }
+    ]
+  },
+  "4": {
+    "nome": "Serra",
+    "regioes": [
+      {
+        "nome": "Laranjeiras",
+        "data": "02/10",
+        "periodo": "Manhã",
+        "endereco": "Av Central, nº 1153, Parque Residencial Laranjeiras - Serra/ES",
+        "referencia": "Em frente a Metal Nobre / ao lado da New Century",
+        "localizacao": "https://maps.app.goo.gl/HVa7u2W6PijT3oTd9",
+        "horarios": ["08:30", "09:00", "09:30", "10:00", "10:30", "11:00"]
+      },
+      {
+        "nome": "Porto Canoa",
+        "data": "02/10",
+        "periodo": "Tarde",
+        "endereco": "R. João de Barros, nº 11, Ed. Irmã Deolinda, Porto Canoa - Serra/ES",
+        "referencia": "Ao lado da Dantasmed / em frente a Picanha na Brasa / na rua da Eskimo Sorveteria. O exame será realizado na clínica Optoclinic",
+        "localizacao": "https://maps.app.goo.gl/UkWwF4ArESkAXXa38",
+        "horarios": ["13:30", "14:00", "14:30", "15:00", "15:30", "16:00"]
+      }
+    ]
+  },
+  "5": {
+    "nome": "Campo Grande",
+    "regioes": [
+      {
+        "nome": "Cariacica",
+        "data": "01/10",
+        "periodo": "Tarde",
+        "endereco": "Av. Expedito Garcia, Quadra 7, nº 188, Campo Grande, Cariacica/ES",
+        "referencia": "Ao lado da Colibri e da Oboticário / em frente a Rotatória de Campo Grande. O exame será realizado na clínica Optoclinic",
+        "localizacao": "https://maps.app.goo.gl/dP5bPekB2e9BK8yx9",
+        "horarios": ["13:30", "14:00", "14:30", "15:00", "15:30", "16:00"]
+      }
+    ]
+  }
+};
